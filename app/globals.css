@@ -1,0 +1,236 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:#050816;
+  overflow-x:hidden;
+}
+
+.main{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  position:relative;
+}
+
+.background{
+  position:fixed;
+  inset:0;
+
+  background:
+    radial-gradient(circle at top left,#9333ea,transparent 25%),
+    radial-gradient(circle at bottom right,#7e22ce,transparent 30%),
+    #050816;
+
+  animation:bgAnimation 8s infinite alternate;
+}
+
+@keyframes bgAnimation{
+  from{
+    transform:scale(1);
+  }
+
+  to{
+    transform:scale(1.1);
+  }
+}
+
+.card{
+  position:relative;
+  z-index:10;
+
+  width:100%;
+  max-width:700px;
+
+  padding:40px;
+
+  border-radius:30px;
+
+  text-align:center;
+
+  background:rgba(255,255,255,.05);
+
+  backdrop-filter:blur(20px);
+
+  border:1px solid rgba(255,255,255,.1);
+
+  color:white;
+
+  box-shadow:
+    0 0 20px #9333ea,
+    0 0 50px #9333ea;
+}
+
+.avatar{
+  width:160px;
+  height:160px;
+
+  border-radius:50%;
+
+  object-fit:cover;
+
+  border:4px solid #a855f7;
+
+  box-shadow:
+    0 0 20px #9333ea,
+    0 0 50px #9333ea;
+}
+
+.title{
+  margin-top:20px;
+
+  font-size:3rem;
+
+  text-shadow:
+    0 0 10px #c084fc,
+    0 0 20px #9333ea,
+    0 0 40px #9333ea;
+}
+
+.badge{
+  display:inline-block;
+
+  margin-top:15px;
+
+  padding:10px 25px;
+
+  border-radius:999px;
+
+  background:#9333ea;
+
+  font-weight:bold;
+
+  box-shadow:
+    0 0 20px #9333ea;
+}
+
+.description{
+  margin-top:25px;
+
+  color:#d4d4d8;
+
+  line-height:1.8;
+}
+
+.skills{
+  margin-top:25px;
+
+  display:flex;
+  justify-content:center;
+  gap:15px;
+
+  flex-wrap:wrap;
+}
+
+.skill{
+  padding:12px 20px;
+
+  border-radius:15px;
+
+  background:rgba(255,255,255,.08);
+
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.socials{
+  margin-top:35px;
+
+  display:flex;
+  flex-direction:column;
+
+  gap:15px;
+}
+
+.socialButton{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  gap:12px;
+
+  text-decoration:none;
+
+  color:white;
+
+  padding:18px;
+
+  border-radius:15px;
+
+  background:rgba(255,255,255,.08);
+
+  border:1px solid rgba(255,255,255,.1);
+
+  transition:all .3s ease;
+}
+
+/* Instagram */
+
+.socialButton:nth-child(1):hover{
+  transform:translateY(-8px);
+
+  background:linear-gradient(
+    135deg,
+    #ff0080,
+    #ff5f6d,
+    #ffd600
+  );
+
+  box-shadow:
+    0 0 20px #ff0080,
+    0 0 40px #ff5f6d,
+    0 0 80px #ffd600;
+}
+
+/* TikTok */
+
+.socialButton:nth-child(2):hover{
+  transform:translateY(-8px);
+
+  background:linear-gradient(
+    135deg,
+    #ff0050,
+    #ff4dd2,
+    #00f2ff
+  );
+
+  box-shadow:
+    0 0 20px #ff0050,
+    0 0 40px #ff0050,
+    0 0 80px #00f2ff;
+}
+
+/* Discord */
+
+.socialButton:nth-child(3):hover{
+  transform:translateY(-8px);
+
+  background:#5865F2;
+
+  box-shadow:
+    0 0 20px #5865F2,
+    0 0 50px #5865F2,
+    0 0 100px #5865F2;
+}
+
+/* Snapchat */
+
+.socialButton:nth-child(4):hover{
+  transform:translateY(-8px);
+
+  background:#FFD600;
+
+  color:black;
+
+  box-shadow:
+    0 0 20px #FFD600,
+    0 0 50px #FFD600,
+    0 0 100px #FFD600;
+}
